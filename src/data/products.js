@@ -303,24 +303,24 @@ export const catName = (slug) => CATEGORIES.find((c) => c.slug === slug)?.name |
 // "Shop the room" scenes – dots placed over the photo, each linked to a product
 export const ROOMS = [
   {
-    slug: 'living', name: 'The green living room', tag: 'Living room', photo: '1618221195710-dd6b41faaea6',
-    text: 'A low sofa, a warm wood table and soft evening light. Everything here is in stock.',
-    spots: [ { id: 1, x: 47, y: 56 }, { id: 18, x: 40, y: 74 }, { id: 22, x: 79, y: 42 }, { id: 30, x: 61, y: 64 } ],
+    slug: 'living', name: 'The grey living room', tag: 'Living room', photo: '1618221195710-dd6b41faaea6',
+    text: 'A low sofa in stone weave, a chunky wood table and a lamp that reaches right over the seat.',
+    spots: [ { id: 1, v: 1, x: 56, y: 63 }, { id: 16, x: 37, y: 75 }, { id: 22, x: 66, y: 43 }, { id: 9, x: 12, y: 72 } ],
   },
   {
-    slug: 'reading', name: 'A corner for reading', tag: 'Living room', photo: '1618220179428-22790b461013',
-    text: 'One good chair, a lamp you can read by and somewhere to put your tea.',
-    spots: [ { id: 7, x: 70, y: 66 }, { id: 20, x: 46, y: 55 }, { id: 33, x: 15, y: 60 }, { id: 26, x: 33, y: 38 } ],
+    slug: 'golden', name: 'Golden hour corner', tag: 'Living room', photo: '1618220179428-22790b461013',
+    text: 'One deep armchair, a woven sideboard and a lamp you can actually read by.',
+    spots: [ { id: 7, v: 1, x: 70, y: 84 }, { id: 20, x: 52, y: 79 }, { id: 26, x: 33, y: 50 }, { id: 33, x: 65, y: 61 } ],
   },
   {
     slug: 'bedroom', name: 'Quiet bedroom', tag: 'Bedroom', photo: '1556020685-ae41abfc9365',
-    text: 'Washed linen, a long sideboard for clothes and a mirror that bounces the light around.',
-    spots: [ { id: 29, x: 22, y: 82 }, { id: 20, x: 52, y: 52 }, { id: 36, x: 45, y: 38 } ],
+    text: 'Washed linen, a long low sideboard for clothes and a mirror that bounces the light around.',
+    spots: [ { id: 29, x: 24, y: 84 }, { id: 20, x: 46, y: 64 }, { id: 36, x: 48, y: 44 } ],
   },
   {
     slug: 'dining', name: 'Long dinners', tag: 'Dining room', photo: '1617806118233-18e1de247200',
-    text: 'Velvet chairs, a big table and a pendant hung low enough to make it feel close.',
-    spots: [ { id: 13, x: 42, y: 74 }, { id: 32, x: 50, y: 60 }, { id: 23, x: 88, y: 58 } ],
+    text: 'Velvet chairs around a big table, a tall lamp in the corner and something green on every surface.',
+    spots: [ { id: 13, x: 50, y: 72 }, { id: 22, x: 22, y: 33 }, { id: 32, x: 34, y: 47 } ],
   },
 ]
 

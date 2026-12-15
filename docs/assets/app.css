@@ -657,6 +657,9 @@
   .table {
     display: table;
   }
+  .aspect-\[3\/2\] {
+    aspect-ratio: 3/2;
+  }
   .aspect-\[3\/4\] {
     aspect-ratio: 3/4;
   }
@@ -2133,9 +2136,6 @@
     }
     .sm\:hidden {
       display: none;
-    }
-    .sm\:aspect-\[16\/8\] {
-      aspect-ratio: 16/8;
     }
     .sm\:aspect-auto {
       aspect-ratio: auto;

@@ -59,10 +59,10 @@ export default function Home() {
         </div>
         <div className="relative lg:col-span-7">
           <div className="relative aspect-[4/3.4] overflow-hidden rounded-[3px] bg-oat animate-fade">
-            <img src={img(ROOMS[0].photo, 1400, 1190)} alt="Living room with a green sofa and a round wooden table" className="size-full object-cover" fetchPriority="high" />
+            <img src={img(ROOMS[0].photo, 1400, 1190)} alt="Living room with a grey sofa and a low wooden coffee table" className="size-full object-cover" fetchPriority="high" />
           </div>
-          <Link to={`/product/${wren.slug}`} className="group absolute -bottom-6 left-4 flex items-center gap-4 bg-paper p-3 pr-5 shadow-[0_20px_40px_-20px_rgb(0_0_0/0.35)] animate-rise [animation-delay:500ms] sm:left-8">
-            <img src={img(wren.variants[0].photo, 160, 160)} alt="" className="size-16 object-cover" />
+          <Link to={`/product/${wren.slug}?c=1`} className="group absolute -bottom-6 left-4 flex items-center gap-4 bg-paper p-3 pr-5 shadow-[0_20px_40px_-20px_rgb(0_0_0/0.35)] animate-rise [animation-delay:500ms] sm:left-8">
+            <img src={img(wren.variants[1].photo, 160, 160)} alt="" className="size-16 object-cover" />
             <span>
               <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">In this room</span>
               <span className="block font-serif text-2xl leading-tight">{wren.name}</span>
@@ -110,7 +110,7 @@ export default function Home() {
           </Reveal>
         </div>
         <Reveal className="wrap mt-8">
-          <Hotspots room={ROOMS[1]} className="aspect-[4/3] rounded-[3px] sm:aspect-[16/8]" />
+          <Hotspots room={ROOMS[1]} className="rounded-[3px]" />
           <div className="mt-4 flex justify-between text-[13px]"><span className="text-stone">{ROOMS[1].name}</span><Link to="/rooms" className="link-u font-semibold">See all rooms</Link></div>
         </Reveal>
       </section>
