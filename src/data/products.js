@@ -121,7 +121,7 @@ export const PRODUCTS = [
   p({
     id: 14, slug: 'rook-bar-stool', name: 'Rook bar stool', cat: 'chairs', price: 150, rating: 4.3, reviews: 64, stock: 4,
     material: 'Moulded shell, beech legs, steel ring', dims: { w: 46, d: 48, h: 102 }, lead: 3,
-    variants: [{ name: 'Black', hex: '#1f1f1f', photo: '1506439773649-6e0eb8cfb237' }],
+    variants: [{ name: 'Black', hex: '#1f1f1f', photo: '1581539250439-c96689b516dd' }],
     desc: 'Counter-height stool with a footrest ring. Seat height 75 cm – right for kitchen islands.',
     points: ['Seat height 75 cm', 'Steel footrest', 'Felt floor protectors included'],
   }),
