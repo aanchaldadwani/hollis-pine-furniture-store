@@ -278,7 +278,7 @@ export function Footer() {
           ) : (
             <form onSubmit={(e) => { e.preventDefault(); if (/\S+@\S+\.\S+/.test(email)) setDone(true) }} className="mt-6 flex max-w-md border-b border-paper/40 focus-within:border-butter">
               <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Your email address" aria-label="Email address" className="w-full bg-transparent py-3 text-[15px] outline-none placeholder:text-paper/40" />
-              <button className="flex items-center gap-2 text-[13px] font-semibold uppercase tracking-wide text-butter">Sign up <FiArrowRight /></button>
+              <button className="flex shrink-0 items-center gap-2 whitespace-nowrap text-[13px] font-semibold uppercase tracking-wide text-butter">Sign up <FiArrowRight /></button>
             </form>
           )}
         </div>

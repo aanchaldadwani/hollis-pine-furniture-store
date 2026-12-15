@@ -192,7 +192,7 @@ export default function Product({ slug, query }) {
 
       <Reviews p={p} />
 
-      {recentItems.length > 0 && (
+      {recentItems.length > 1 && (
         <section className="wrap pt-24">
           <h2 className="text-4xl">Recently viewed</h2>
           <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-10 lg:grid-cols-4">{recentItems.map((x) => <ProductCard key={x.id} p={x} onQuick={setQuick} />)}</div>

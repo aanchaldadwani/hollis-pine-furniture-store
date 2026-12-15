@@ -181,7 +181,7 @@ export default function Home() {
         </div>
       </section>
 
-      {recentItems.length > 0 && (
+      {recentItems.length > 1 && (
         <section className="wrap pt-24">
           <h2 className="mb-8 text-4xl">Recently viewed</h2>
           <div className="grid grid-cols-2 gap-x-5 gap-y-10 lg:grid-cols-4">{recentItems.map((p) => <ProductCard key={p.id} p={p} onQuick={setQuick} />)}</div>
