@@ -308,7 +308,7 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap flex flex-col gap-2 border-t border-paper/15 py-6 text-[12px] text-paper/50 sm:flex-row sm:justify-between">
-        <p>© 2026 Hollis & Pine. Demo store – a portfolio project by Aanchal Dadwani. Sample products, no real orders.</p>
+        <p>© 2026 Hollis & Pine. Designed & built by Aanchal Dadwani.</p>
         <p>Built with React & Tailwind CSS · Photos from Unsplash</p>
       </div>
     </footer>

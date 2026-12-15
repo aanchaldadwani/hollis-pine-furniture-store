@@ -155,7 +155,7 @@ export default function Checkout() {
             {step === 2 && (
               <>
                 <h1 className="text-4xl">Payment</h1>
-                <p className="mt-2 flex items-center gap-2 text-[13px] text-stone"><FiLock /> This is a demo store – no money is taken. Use the test card 4242 4242 4242 4242.</p>
+                <p className="mt-2 flex items-center gap-2 text-[13px] text-stone"><FiLock /> Test mode – no money is taken. Use the test card 4242 4242 4242 4242.</p>
                 <div className="mt-6 space-y-2">
                   {[['card', 'Credit or debit card'], ['paypal', 'PayPal']].map(([k, l]) => (
                     <label key={k} className={cx('flex cursor-pointer items-center gap-3 border bg-white px-4 py-3.5 text-[14px]', pay.method === k ? 'border-ink' : 'border-rule')}>
@@ -173,7 +173,7 @@ export default function Checkout() {
                     <button type="button" onClick={() => setPay({ ...pay, number: '4242 4242 4242 4242', exp: '12/29', cvc: '123', name: pay.name || `${f.first} ${f.last}`.trim() })} className="col-span-2 justify-self-start text-[12px] text-moss underline underline-offset-4">Fill in the test card</button>
                   </div>
                 ) : (
-                  <p className="mt-5 bg-oat p-4 text-[14px]">You’ll be sent to PayPal to log in and confirm. (In this demo we skip that step.)</p>
+                  <p className="mt-5 bg-oat p-4 text-[14px]">You’ll be sent to PayPal to log in and confirm. (In test mode we skip that step.)</p>
                 )}
               </>
             )}

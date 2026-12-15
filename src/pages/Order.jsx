@@ -12,7 +12,7 @@ export default function Order({ no }) {
     return (
       <div className="wrap py-24 text-center">
         <p className="font-serif text-5xl">We couldn’t find order {no}</p>
-        <p className="mt-2 text-stone">Orders are saved in this browser only, as this is a demo store.</p>
+        <p className="mt-2 text-stone">Orders are saved in this browser only.</p>
         <Link to="/shop" className="btn-solid mt-6">Back to the shop</Link>
       </div>
     )
