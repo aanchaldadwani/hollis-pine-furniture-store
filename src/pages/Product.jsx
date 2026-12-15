@@ -37,7 +37,7 @@ function Dimensions({ d }) {
   if (!d.h) return <p>{d.w} × {d.d} cm</p>
   return (
     <div className="flex flex-wrap items-center gap-8">
-      <svg viewBox="0 0 220 120" className="w-56 text-ink" aria-hidden>
+      <svg viewBox="0 0 240 120" className="w-60 text-ink" aria-hidden>
         <rect x="20" y="30" width="150" height="60" fill="none" stroke="currentColor" strokeWidth="1.5" />
         <path d="M170 30 l30 -18 M170 90 l30 -18 M200 12 v60 M20 30 l30 -18 h150" fill="none" stroke="currentColor" strokeWidth="1.5" />
         <text x="95" y="108" fontSize="11" textAnchor="middle" fill="currentColor">W {d.w} cm</text>
