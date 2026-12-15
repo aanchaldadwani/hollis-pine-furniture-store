@@ -16,17 +16,17 @@ function Gallery({ photos, name }) {
     <div className="flex flex-col-reverse gap-3 lg:flex-row">
       <div className="no-bar flex gap-3 overflow-x-auto lg:w-[84px] lg:flex-col">
         {photos.map((ph, k) => (
-          <button key={ph} type="button" onClick={() => setI(k)} aria-label={`Photo ${k + 1}`} className={cx('aspect-[4/5] w-[72px] shrink-0 overflow-hidden rounded-[2px] bg-oat ring-offset-2 ring-offset-paper transition lg:w-full', i === k ? 'ring-1 ring-ink' : 'opacity-70 hover:opacity-100')}>
-            <img src={img(ph, 160, 200)} alt="" className="size-full object-cover" />
+          <button key={ph} type="button" onClick={() => setI(k)} aria-label={`Photo ${k + 1}`} className={cx('aspect-square w-[72px] shrink-0 overflow-hidden rounded-[2px] bg-oat ring-offset-2 ring-offset-paper transition lg:w-full', i === k ? 'ring-1 ring-ink' : 'opacity-70 hover:opacity-100')}>
+            <img src={img(ph, 160, 160)} alt="" className="size-full object-cover" />
           </button>
         ))}
       </div>
       <div
-        className="relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden rounded-[3px] bg-oat"
+        className="relative aspect-[4/3] flex-1 cursor-zoom-in overflow-hidden rounded-[3px] bg-oat"
         onMouseMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setZoom({ x: ((e.clientX - r.left) / r.width) * 100, y: ((e.clientY - r.top) / r.height) * 100 }) }}
         onMouseLeave={() => setZoom(null)}
       >
-        <img key={photos[i]} src={img(photos[i], 1100, 1375)} alt={name} className="size-full object-cover animate-fade transition-transform duration-200" style={zoom ? { transform: 'scale(1.6)', transformOrigin: `${zoom.x}% ${zoom.y}%` } : undefined} />
+        <img key={photos[i]} src={img(photos[i], 1400, 1050)} alt={name} className="size-full object-cover animate-fade transition-transform duration-200" style={zoom ? { transform: 'scale(1.6)', transformOrigin: `${zoom.x}% ${zoom.y}%` } : undefined} />
         <span className="pointer-events-none absolute bottom-3 right-3 bg-paper/90 px-2 py-1 text-[11px] text-stone">{i + 1} / {photos.length}</span>
       </div>
     </div>
@@ -130,7 +130,7 @@ export default function Product({ slug, query }) {
     <>
       <div className="wrap pt-6"><Crumbs items={[{ label: 'Home', to: '/' }, { label: catName(p.cat), to: `/shop?cat=${p.cat}` }, { label: p.name }]} /></div>
       <section className="wrap grid gap-10 pt-6 lg:grid-cols-12 lg:gap-14">
-        <div className="min-w-0 lg:col-span-7"><Gallery photos={photos} name={`${p.name} in ${variant.name}`} /></div>
+        <div className="min-w-0 lg:col-span-7 lg:sticky lg:top-24 lg:self-start"><Gallery photos={photos} name={`${p.name} in ${variant.name}`} /></div>
         <div className="min-w-0 lg:col-span-5">
           <div className="lg:sticky lg:top-24">
             <div className="flex items-center gap-3"><Badge text={p.badge} /><a href="#reviews" onClick={(e) => { e.preventDefault(); document.getElementById('reviews')?.scrollIntoView({ behavior: 'smooth' }) }} className="flex items-center gap-2 text-[13px] text-stone hover:text-ink"><Stars value={p.rating} /> {p.rating} ({p.reviews})</a></div>

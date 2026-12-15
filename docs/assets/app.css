@@ -2345,6 +2345,9 @@
     .lg\:gap-14 {
       gap: calc(var(--spacing) * 14);
     }
+    .lg\:self-start {
+      align-self: flex-start;
+    }
     .lg\:px-0 {
       padding-inline: 0px;
     }
